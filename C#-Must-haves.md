@@ -1,5 +1,3 @@
-# C# Must-haves
-
 * [Nutshell] - C# 6.0 in a Nutshell: The Definitive Reference, 6/e (Paperback)
 * [in Depth] - C# in Depth, 3/e (Paperback)
 * [LinqPad] - LinqPad
